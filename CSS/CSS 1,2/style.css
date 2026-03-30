@@ -1,0 +1,28 @@
+*{
+    font-family: 'Courier New';
+    background-color: bisque;
+}
+h3{
+    color: rgb(176, 1, 141);
+}
+h1{
+    color: #ff230a;
+}
+#login{
+    background: white;
+}
+#signup{
+    background-color: aquamarine; color: white;
+}
+.up{
+    background-color: lightgreen;
+    font-weight: 600;
+}
+/* discendant selector */
+p a{
+    color: rgb(55, 4, 103);
+     
+}
+p+h3{
+    color: black;
+}

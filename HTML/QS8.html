@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Search</title>
+</head>
+<body>
+    <form action="/action">
+        <div>
+            <input type="checkbox" name="age" id="age">
+            <label for="age">I am 18+</label>
+        </div>
+        <div>
+            <input type="radio" name="payment_gateway" id="phone pe" value="PhnPe">
+            <label for="phone pe">Phone Pe</label>
+            <input type="radio" name="payment_gateway" id="Google Pay" value="GPay">
+            <label for="Google Pay">Google Pay</label>
+            <input type="radio" name="payment_gateway" id="paytm" value="Paytm">
+            <label for="paytm">Paytm</label>
+            <input type="radio" name="payment_gateway" id="amazon pay" value="AmznPay">
+            <label for="amazon pay">Amazon Pay</label>
+        </div>
+        <div>
+            <label for="profession">Your Profession</label>
+            <select name="profession" id="profession">
+                <option value="">Select your option</option>
+                <option value="farmer">Farmer</option>
+                <option value="teacher">Teacher</option>
+                <option value="businessman">Businessman</option>
+                <option value="student">Student</option>
+            </select>
+        </div>
+        <div>
+            <label for="volume">Volume level</label>
+        <input type="range" min="0" max="20" name="volume" id="volume" step="5" value="5">
+        </div>
+        <label for="textarea">Please give your valuable feedback:</label>
+        <textarea name="feedback" id="textarea" cols="70" rows="6"></textarea>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
